@@ -1,5 +1,7 @@
 # Erdos Problem #558: Five New Lower Bounds for Diagonal Complete Bipartite Ramsey Numbers
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25677478.svg)](https://doi.org/10.5281/zenodo.25677478)
+
 This repository reports five new lower bounds for two-color diagonal complete bipartite Ramsey numbers $R_2(K_{s,t}) = R(K_{s,t}, K_{s,t})$, directly advancing [Erdos Problem #558](https://www.erdosproblems.com/558) ("Determine $R_k(K_{s,t})$").
 
 Each witness is an explicit near-regular **2-block circulant** two-coloring of $K_N$ on $N = 2m$ vertices (with $m$ even) avoiding monochromatic $K_{s,t}$ in both color classes. All five lower bounds strictly improve the standing entries in Radziszowski's dynamic survey *Small Ramsey Numbers* (Electronic Journal of Combinatorics, DS1.18, 2026, Section 3.3.1(k), originally from Harborth and Krause, 2006).
