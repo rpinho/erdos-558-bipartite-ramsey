@@ -1,0 +1,231 @@
+{
+  "records": [
+    {
+      "problem": "Erdos Problem #558",
+      "ramsey_number": "R_2(K_{3,7})",
+      "s": 3,
+      "t": 7,
+      "witness_vertices": 44,
+      "new_lower_bound": 45,
+      "prior_lower_bound": 42,
+      "improvement": 3,
+      "prior_reference": "HaKr2 (2006) / Radziszowski DS1.18 (2026) Sec 3.3.1(k)",
+      "construction": "2-block circulant",
+      "block_size_m": 22,
+      "color0_block0_distances_A": [
+        5,
+        7,
+        8,
+        9,
+        10
+      ],
+      "color0_block1_distances_C": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        11
+      ],
+      "color0_cross_distances_B": [
+        2,
+        3,
+        4,
+        5,
+        8,
+        9,
+        11,
+        12,
+        17,
+        18,
+        21
+      ],
+      "matrix_file": "witnesses/K3_7_N44.txt",
+      "matrix_sha256": "9fdcb517a472f31c33c97f00b6a2e49d38c8ae8f2fffadc82007fbd53e2f7ebe"
+    },
+    {
+      "problem": "Erdos Problem #558",
+      "ramsey_number": "R_2(K_{3,8})",
+      "s": 3,
+      "t": 8,
+      "witness_vertices": 52,
+      "new_lower_bound": 53,
+      "prior_lower_bound": 43,
+      "improvement": 10,
+      "prior_reference": "HaKr2 (2006) / Radziszowski DS1.18 (2026) Sec 3.3.1(k)",
+      "construction": "2-block circulant",
+      "block_size_m": 26,
+      "color0_block0_distances_A": [
+        4,
+        5,
+        7,
+        10,
+        11,
+        12
+      ],
+      "color0_block1_distances_C": [
+        1,
+        2,
+        3,
+        6,
+        8,
+        9,
+        13
+      ],
+      "color0_cross_distances_B": [
+        0,
+        2,
+        3,
+        11,
+        12,
+        14,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "matrix_file": "witnesses/K3_8_N52.txt",
+      "matrix_sha256": "e4126f4f18f0d73fabe2391bbd78eb34084a6099f46df14ac366ab0533a681ef"
+    },
+    {
+      "problem": "Erdos Problem #558",
+      "ramsey_number": "R_2(K_{4,5})",
+      "s": 4,
+      "t": 5,
+      "witness_vertices": 44,
+      "new_lower_bound": 45,
+      "prior_lower_bound": 42,
+      "improvement": 3,
+      "prior_reference": "HaKr2 (2006) / Radziszowski DS1.18 (2026) Sec 3.3.1(k)",
+      "construction": "2-block circulant",
+      "block_size_m": 22,
+      "color0_block0_distances_A": [
+        1,
+        2,
+        6,
+        7,
+        8,
+        11
+      ],
+      "color0_block1_distances_C": [
+        3,
+        4,
+        5,
+        9,
+        10
+      ],
+      "color0_cross_distances_B": [
+        4,
+        6,
+        7,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        16,
+        19
+      ],
+      "matrix_file": "witnesses/K4_5_N44.txt",
+      "matrix_sha256": "5a16f745ce72a89bafe7ba72efae9ae5c1c6ff72aea52ce11455dc6187a9b673"
+    },
+    {
+      "problem": "Erdos Problem #558",
+      "ramsey_number": "R_2(K_{4,6})",
+      "s": 4,
+      "t": 6,
+      "witness_vertices": 48,
+      "new_lower_bound": 49,
+      "prior_lower_bound": 43,
+      "improvement": 6,
+      "prior_reference": "HaKr2 (2006) / Radziszowski DS1.18 (2026) Sec 3.3.1(k)",
+      "construction": "2-block circulant",
+      "block_size_m": 24,
+      "color0_block0_distances_A": [
+        1,
+        2,
+        3,
+        6,
+        7,
+        8
+      ],
+      "color0_block1_distances_C": [
+        4,
+        5,
+        6,
+        9,
+        10,
+        11,
+        12
+      ],
+      "color0_cross_distances_B": [
+        0,
+        2,
+        3,
+        5,
+        7,
+        9,
+        10,
+        13,
+        18,
+        20,
+        23
+      ],
+      "matrix_file": "witnesses/K4_6_N48.txt",
+      "matrix_sha256": "64986ede0922ff3ad713d34c0cdfa71e2518c57fd67ce51fd15114cec1839c43"
+    },
+    {
+      "problem": "Erdos Problem #558",
+      "ramsey_number": "R_2(K_{4,7})",
+      "s": 4,
+      "t": 7,
+      "witness_vertices": 56,
+      "new_lower_bound": 57,
+      "prior_lower_bound": 54,
+      "improvement": 3,
+      "prior_reference": "HaKr2 (2006) / Radziszowski DS1.18 (2026) Sec 3.3.1(k)",
+      "construction": "2-block circulant",
+      "block_size_m": 28,
+      "color0_block0_distances_A": [
+        1,
+        6,
+        7,
+        9,
+        10,
+        11,
+        12,
+        14
+      ],
+      "color0_block1_distances_C": [
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        13
+      ],
+      "color0_cross_distances_B": [
+        0,
+        2,
+        3,
+        4,
+        6,
+        11,
+        12,
+        15,
+        21,
+        22,
+        23,
+        24,
+        27
+      ],
+      "matrix_file": "witnesses/K4_7_N56.txt",
+      "matrix_sha256": "992243202c5272d0927c8887a650a76bbd77f905a64b3b836ba77dec5d57348f"
+    }
+  ]
+}
